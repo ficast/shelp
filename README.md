@@ -11,9 +11,7 @@ Shelp is a small command-line utility that uses an OpenAI API LLM to generate ba
 
 #### Requirements
 
-- POSIX-compatible OS (Linux or macOS).
 - libcurl development headers (for linking).
-- A working implementation of `chatgpt.h` providing `chatgpt_query()`.
 - An OpenAI API key set in the environment variable: `OPENAI_API_KEY`.
 - C compiler (gcc/clang).
 
