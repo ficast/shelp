@@ -127,6 +127,7 @@ to another value (e.g., `"bash/linux"`) before compiling, if you want the prompt
 - Fork the repo, fix issues, or improve prompt templates and shell detection.
 - Add safer defaults / confirmation prompts for destructive commands.
 - Consider adding a dry-run mode or syntax-only validation.
+- Test and validate for Linux / Windows
 
 #### License
 
